@@ -1,0 +1,9 @@
+n,MAE,RMSE,R2,MBE,MASE,sMAPE,Skill_vs_Pers,model,level,split,horizon_months
+6528,19.0817,23.7802,0.5599,1.4192,1.0002,30.5544,0.0,Persistence,upazilas,val_2023,1
+6528,43.0029,52.958,-1.1828,-0.0758,2.2541,62.7045,0.0,Persistence,upazilas,val_2023,3
+6528,54.5719,65.936,-2.3837,-1.8471,2.8605,78.9309,0.0,Persistence,upazilas,val_2023,6
+6528,12.9567,17.4757,0.7623,-6.8542,0.6792,22.4285,0.0,Persistence,upazilas,val_2023,12
+6528,21.5676,27.9925,0.4668,-1.4937,1.1305,32.762,0.0,Persistence,upazilas,test_2024,1
+6528,41.7613,52.0051,-0.8404,-0.9871,2.189,62.5762,0.0,Persistence,upazilas,test_2024,3
+6528,52.9662,64.2743,-1.8111,0.103,2.7763,77.6534,0.0,Persistence,upazilas,test_2024,6
+6528,9.7967,13.9807,0.867,1.578,0.5135,16.4841,0.0,Persistence,upazilas,test_2024,12

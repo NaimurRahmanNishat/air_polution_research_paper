@@ -1,0 +1,17 @@
+group,horizon_months,base_MAE,permuted_MAE,delta_MAE_increase
+PM2.5_History,1,9.3463,14.7641,5.4178
+PM2.5_History,3,8.8796,13.1164,4.2367
+PM2.5_History,6,8.914,11.795,2.881
+PM2.5_History,12,8.7339,12.813,4.0791
+Meteorology_All,1,9.3463,17.9452,8.5989
+Meteorology_All,3,8.8796,18.9952,10.1155
+Meteorology_All,6,8.914,19.7078,10.7939
+Meteorology_All,12,8.7339,16.3608,7.6269
+Seasonal_Time,1,9.3463,15.9259,6.5796
+Seasonal_Time,3,8.8796,20.1695,11.2899
+Seasonal_Time,6,8.914,25.9536,17.0396
+Seasonal_Time,12,8.7339,26.7565,18.0226
+Static_Geography,1,9.3463,9.7198,0.3735
+Static_Geography,3,8.8796,9.2368,0.3572
+Static_Geography,6,8.914,9.5165,0.6025
+Static_Geography,12,8.7339,9.0941,0.3602

@@ -1,0 +1,89 @@
+model,horizon_months,feature,family,mean_abs_ig
+LSTM,1,pm25,PM2.5 History,22.2815
+LSTM,1,temp_mean_C,Meteorology,7.3304
+LSTM,1,rh_mean_pct,Meteorology,7.2917
+LSTM,1,precip_total_mm,Meteorology,6.4867
+LSTM,1,wind_speed_ms,Meteorology,3.8753
+LSTM,1,solar_rad_MJm2,Meteorology,7.4141
+LSTM,1,pressure_msl_hPa,Meteorology,6.6259
+LSTM,1,month_sin,Seasonal Time,23.7211
+LSTM,1,month_cos,Seasonal Time,13.0457
+LSTM,1,lat,Geography,4.6824
+LSTM,1,lon,Geography,4.6142
+LSTM,3,pm25,PM2.5 History,28.7415
+LSTM,3,temp_mean_C,Meteorology,14.4966
+LSTM,3,rh_mean_pct,Meteorology,6.9863
+LSTM,3,precip_total_mm,Meteorology,7.6796
+LSTM,3,wind_speed_ms,Meteorology,3.9641
+LSTM,3,solar_rad_MJm2,Meteorology,8.7382
+LSTM,3,pressure_msl_hPa,Meteorology,8.5455
+LSTM,3,month_sin,Seasonal Time,29.4461
+LSTM,3,month_cos,Seasonal Time,15.8268
+LSTM,3,lat,Geography,4.9518
+LSTM,3,lon,Geography,5.0238
+LSTM,6,pm25,PM2.5 History,41.2432
+LSTM,6,temp_mean_C,Meteorology,15.4163
+LSTM,6,rh_mean_pct,Meteorology,5.6143
+LSTM,6,precip_total_mm,Meteorology,9.4361
+LSTM,6,wind_speed_ms,Meteorology,7.1488
+LSTM,6,solar_rad_MJm2,Meteorology,10.796
+LSTM,6,pressure_msl_hPa,Meteorology,9.9524
+LSTM,6,month_sin,Seasonal Time,39.9883
+LSTM,6,month_cos,Seasonal Time,24.4285
+LSTM,6,lat,Geography,4.8078
+LSTM,6,lon,Geography,6.0659
+LSTM,12,pm25,PM2.5 History,19.663
+LSTM,12,temp_mean_C,Meteorology,8.6331
+LSTM,12,rh_mean_pct,Meteorology,7.3193
+LSTM,12,precip_total_mm,Meteorology,7.0752
+LSTM,12,wind_speed_ms,Meteorology,3.9721
+LSTM,12,solar_rad_MJm2,Meteorology,8.5037
+LSTM,12,pressure_msl_hPa,Meteorology,7.8659
+LSTM,12,month_sin,Seasonal Time,26.0346
+LSTM,12,month_cos,Seasonal Time,14.5114
+LSTM,12,lat,Geography,4.8108
+LSTM,12,lon,Geography,4.5562
+GraphSAGE_TCN,1,pm25,PM2.5 History,15.6455
+GraphSAGE_TCN,1,temp_mean_C,Meteorology,5.9925
+GraphSAGE_TCN,1,rh_mean_pct,Meteorology,5.1921
+GraphSAGE_TCN,1,precip_total_mm,Meteorology,4.428
+GraphSAGE_TCN,1,wind_speed_ms,Meteorology,3.8739
+GraphSAGE_TCN,1,solar_rad_MJm2,Meteorology,9.1547
+GraphSAGE_TCN,1,pressure_msl_hPa,Meteorology,4.8205
+GraphSAGE_TCN,1,month_sin,Seasonal Time,17.403
+GraphSAGE_TCN,1,month_cos,Seasonal Time,9.5112
+GraphSAGE_TCN,1,lat,Geography,3.0338
+GraphSAGE_TCN,1,lon,Geography,3.1044
+GraphSAGE_TCN,3,pm25,PM2.5 History,15.3556
+GraphSAGE_TCN,3,temp_mean_C,Meteorology,6.0514
+GraphSAGE_TCN,3,rh_mean_pct,Meteorology,5.2243
+GraphSAGE_TCN,3,precip_total_mm,Meteorology,4.7341
+GraphSAGE_TCN,3,wind_speed_ms,Meteorology,3.9445
+GraphSAGE_TCN,3,solar_rad_MJm2,Meteorology,9.6005
+GraphSAGE_TCN,3,pressure_msl_hPa,Meteorology,5.3335
+GraphSAGE_TCN,3,month_sin,Seasonal Time,18.5238
+GraphSAGE_TCN,3,month_cos,Seasonal Time,10.0153
+GraphSAGE_TCN,3,lat,Geography,3.2486
+GraphSAGE_TCN,3,lon,Geography,3.3584
+GraphSAGE_TCN,6,pm25,PM2.5 History,13.7512
+GraphSAGE_TCN,6,temp_mean_C,Meteorology,6.2527
+GraphSAGE_TCN,6,rh_mean_pct,Meteorology,4.4982
+GraphSAGE_TCN,6,precip_total_mm,Meteorology,5.1886
+GraphSAGE_TCN,6,wind_speed_ms,Meteorology,3.4809
+GraphSAGE_TCN,6,solar_rad_MJm2,Meteorology,9.4528
+GraphSAGE_TCN,6,pressure_msl_hPa,Meteorology,5.0766
+GraphSAGE_TCN,6,month_sin,Seasonal Time,17.0379
+GraphSAGE_TCN,6,month_cos,Seasonal Time,9.6099
+GraphSAGE_TCN,6,lat,Geography,3.0185
+GraphSAGE_TCN,6,lon,Geography,3.1201
+GraphSAGE_TCN,12,pm25,PM2.5 History,15.7586
+GraphSAGE_TCN,12,temp_mean_C,Meteorology,5.8092
+GraphSAGE_TCN,12,rh_mean_pct,Meteorology,5.4086
+GraphSAGE_TCN,12,precip_total_mm,Meteorology,4.0893
+GraphSAGE_TCN,12,wind_speed_ms,Meteorology,3.8453
+GraphSAGE_TCN,12,solar_rad_MJm2,Meteorology,8.7645
+GraphSAGE_TCN,12,pressure_msl_hPa,Meteorology,4.7099
+GraphSAGE_TCN,12,month_sin,Seasonal Time,16.6769
+GraphSAGE_TCN,12,month_cos,Seasonal Time,8.9834
+GraphSAGE_TCN,12,lat,Geography,3.0508
+GraphSAGE_TCN,12,lon,Geography,2.9897

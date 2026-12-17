@@ -1,0 +1,9 @@
+n,MAE,RMSE,R2,MBE,MASE,sMAPE,Skill_vs_Pers,model,level,split,horizon_months
+768,18.4531,22.9207,0.5687,1.7066,0.9823,30.1891,0.0,Persistence,districts,val_2023,1
+768,43.0411,52.5311,-1.2655,0.1891,2.2911,64.0545,0.0,Persistence,districts,val_2023,3
+768,54.4412,65.3152,-2.5023,-1.3748,2.8979,80.4717,0.0,Persistence,districts,val_2023,6
+768,12.2621,16.5604,0.7749,-6.1684,0.6527,21.5236,0.0,Persistence,districts,val_2023,12
+768,20.9521,27.1977,0.4602,-1.4839,1.1153,32.302,0.0,Persistence,districts,test_2024,1
+768,40.7764,50.8564,-0.8875,-1.1012,2.1705,62.5005,0.0,Persistence,districts,test_2024,3
+768,52.3009,62.9594,-1.8928,-0.0617,2.784,78.8275,0.0,Persistence,districts,test_2024,6
+768,9.3046,13.1784,0.8733,1.5512,0.4953,15.7852,0.0,Persistence,districts,test_2024,12
